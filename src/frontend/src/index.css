@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 30% 96%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 216 12% 94%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 216 12% 94%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 216 12% 94%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 216 12% 90%;
+    --input: 216 12% 90%;
+    --ring: 221 83% 53%;
+    --radius: 0.625rem;
+    --sidebar-background: 217 53% 11%;
+    --sidebar-foreground: 215 25% 90%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 216 30% 20%;
+    --sidebar-accent-foreground: 215 25% 90%;
+    --sidebar-border: 216 30% 18%;
+    --sidebar-ring: 221 83% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 14px;
+  }
+}
+
+.sidebar-gradient {
+  background: linear-gradient(180deg, #0b1626 0%, #0e223a 100%);
+}
